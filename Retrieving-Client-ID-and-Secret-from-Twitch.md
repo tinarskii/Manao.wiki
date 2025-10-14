@@ -1,7 +1,7 @@
 Before you can interact with chat in Twitch, you need to login to your Twitch account first. That goes the same for ManaoBot. If the user has username and password, ManaoBot has client id and client secrets.
 Here is step-by-step guide on how to retrieve your client id and secrets.
 
-### 1. Step login to Twitch Developer Portal
+### 1. Login to Twitch Developer Portal
 This process is simple, login to your preferred Twitch account at [Twitch Developer Portal](https://dev.twitch.tv/). This account will be the bot's main account. It can be the same with broadcaster account.
 > Make sure the bot's account has **2FA enabled**, if not, read [Setting up Two-Factor Authentication (2FA)
 ](https://help.twitch.tv/s/article/two-factor-authentication)
