@@ -15,7 +15,7 @@ Next, you will be asked for Twitch Client ID, paste your Client ID in the termin
 
 ---
 
-### 2. Login to Twitch
+### 2. Logging in to Twitch
 
 The following message:
 `To continue, please login to your BOT Twitch account (the secondary account for the bot)`
@@ -28,8 +28,14 @@ Then, this message:
 
 Switch to your broadcaster account (or do nothing if you don't have bot account), then press `Enter` to authorize the application again.
 
+---
+
+### 3. Completing the Setup Process
+
 After the setup process is finished, you will see something like this:
 
 ![](https://github.com/user-attachments/assets/ec8055fd-2b1a-4776-9fd6-0b9a67d6349c)
 
 Pressing `y` then `Enter` will open the ManaoBot folder in file explorer.
+
+You can run ManaoBot by navigating the ManaoBot folder, then open the `tools/windows` folder, and open the `START_MANAO.bat` file
