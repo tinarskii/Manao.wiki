@@ -1,5 +1,8 @@
 Setting up Manao is a simple process. This continues from the previous guide where we run the setup script in the last process of installation. This script will manage your Twitch credentials, along with managing hard process into an easy login screen.
 
+
+***
+
 ### 1. Setting up Client ID and Secret
 
 At first, you will be prompt for language (English/Thai). Use your arrow keys to select and press `Enter` to confirm. 
@@ -9,6 +12,8 @@ Then, a step-by-step guide will be shown on how to retrieve client id and secret
 Another confirmation prompt will be shown, press `Enter` again to skip.
 
 Next, you will be asked for Twitch Client ID, paste your Client ID in the terminal then press `Enter`, the same process also goes for Client Secret.
+
+---
 
 ### 2. Login to Twitch
 
