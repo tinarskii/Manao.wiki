@@ -22,9 +22,9 @@ Welcome to the ManaoBot wiki! This wiki has all resources for using ManaoBot. Yo
 ---
 
 ### Commands
-- Moderation Commands
-- Social Commands
-- Music Commands
-- Economy Commands
-- Preferences Commands
-- Information Commands
+- [Moderation Commands](https://github.com/wrong-lang/manao/wiki/Moderation-Commands)
+- [Social Commands](https://github.com/wrong-lang/manao/wiki/Social-Commands)
+- [Music Commands](https://github.com/wrong-lang/manao/wiki/Music-Commands)
+- [Economy Commands](https://github.com/wrong-lang/manao/wiki/Economy-Commands)
+- [Preferences Commands](https://github.com/wrong-lang/manao/wiki/Preferences-Commands)
+- [Information Commands](https://github.com/wrong-lang/manao/wiki/Information-Commands)
