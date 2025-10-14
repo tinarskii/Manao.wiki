@@ -15,6 +15,9 @@ Announces a message to the channel.
 |---------|----------|-------------------------|----------|
 | message | any text | The message to announce | Yes      |
 
+**Examples:** 
+- `!announce 500 Bits For Rewards!`
+
 ---
 
 ### `!game <name>`
@@ -33,6 +36,9 @@ Change the stream's game.
 | Name | Type     | Description          | Required |
 |------|----------|--------------------|----------|
 | name | any text | The name of the game | Yes      |
+
+**Examples:** 
+- `!game Hollow Knight`
 
 ---
 
@@ -53,6 +59,9 @@ Shoutout to someone!
 |------|------|-------------------------|----------|
 | user | user | The user to shoutout to | Yes      |
 
+**Examples:** 
+- `!shoutout f_nt`
+
 ---
 
 ### `!stream <name>`
@@ -71,3 +80,6 @@ Change the stream's name.
 | Name | Type     | Description             | Required |
 |------|----------|-------------------------|----------|
 | name | any text | The name of the stream  | Yes      |
+
+**Examples:** 
+- `!stream BECOMING TOP 500 LUCIO`
