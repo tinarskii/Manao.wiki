@@ -16,7 +16,7 @@
 | Name     | Type | Description | Required |
 |----------|------|-------------|----------|
 | action   | text | EN: The action to perform (should be: set, add) <br> TH: คำสั่งที่ต้องการทำ (ควรเป็น: set, add) | Yes |
-| song(s)  | text | EN: The song(s) you want to set as default, separated by commas (,) <br> TH: เพลงที่คุณต้องการตั้งเป็นเพลงเริ่มต้น, คั่นด้วยเครื่องหมายคอมม่า (,) | Yes |
+| song(s)  | URL, text | EN: The song(s) you want to set as default, separated by commas (,) <br> TH: เพลงที่คุณต้องการตั้งเป็นเพลงเริ่มต้น, คั่นด้วยเครื่องหมายคอมม่า (,) | Yes |
 
 **Examples:**  
 - `!song-default set Royals,Team`  
