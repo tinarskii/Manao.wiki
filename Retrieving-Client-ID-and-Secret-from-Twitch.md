@@ -1,4 +1,4 @@
-Before you can interact with chat in Twitch, you need to login to your Twitch account first. That goes the same for ManaoBot. If the user has username and password, ManaoBot has client id and client secrets.
+Before you can interact with chat in Twitch, you need to login to your Twitch account first. The same goes for ManaoBot. If the user has username and password, ManaoBot has client id and client secrets.
 Here is step-by-step guide on how to retrieve your client id and secrets.
 
 ---
