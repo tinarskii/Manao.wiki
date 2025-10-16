@@ -54,7 +54,7 @@ say(`You've got: ${dish}!`)
 
 ### Managing with Balances
 
-**!transfer <user> <amount>**: Transfer money to a specific user. (An abstraction of an already existing command)
+**!transfer <user> <amount>**: Transfer money to a specific user. (A modification of an already existing command)
 ```
 (async() => {
 let targetName = getInput(1)
