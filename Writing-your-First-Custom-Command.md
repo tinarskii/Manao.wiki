@@ -9,7 +9,7 @@ The way ManaoBot handles its custom commands is by running the code dynamically 
 **Available functions**
 - **say(text)**: Send message to Twitch chat.
 - **getBalance(userID)**: Get specified user balance.
-- **getInput(...index?)**: Get user input from message (e.g. `!command bear fox dog`, getInput(1) -> returns "bear") or returns a full array if index is not specified.
+- **getInput(index?)**: Get user input from message (e.g. `!command bear fox dog`, getInput(1) -> returns "bear") or returns a full array if index is not specified.
 - **addBalance(userID, amount)**: Add specified amount of money to user.
 - **setBalance(userID, amount)**: Set specified amount of money to user.
 - **subtractBalance(userID, amount)**: Subtract specified amount of money to user.
