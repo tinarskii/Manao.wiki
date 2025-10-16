@@ -27,6 +27,24 @@ The way ManaoBot handles its custom commands is by running the code dynamically 
 
 **!hello [name]**: Greets user that execute this command or a specified text
 ```
-let name = getInput(1) || `@{meta.user}`
+let name = getInput(1) || `@${meta.user}`
 say(`Hello ${name}!`)
+```
+
+**!roll**: Roll a die
+```
+let result = Math.ceil(Math.random() * 6)
+say(`Result: ${result}`)
+```
+
+**!dish**: Return a random dish
+```
+let dishes = [
+"Kao Pad Krapao",
+"Pad Thai",
+"Khao Soi",
+"Mango with Sticky Rice"
+]
+let dish = dishes[Math.floor(Math.random() * dishes.length)]
+say(`You've got: ${dish}!`)
 ```
