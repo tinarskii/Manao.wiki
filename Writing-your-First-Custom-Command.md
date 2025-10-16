@@ -1,0 +1,32 @@
+In ManaoWeb Command Manager, you can add your new custom commands! Which may require a lot of programming, but I will guide you through writing your first command. You may need to have a little programming knowledge beforehand. But if you are lazy, copy this entire page into ChatGPT and ask it to do its job.
+
+---
+
+### Available Functions and Variables
+
+The way ManaoBot handles its custom commands is by running the code dynamically inside a controlled environment which is called "context" in which I provide a handful of useful functions and variables for you to use within the code:
+
+**Available functions**
+- **say(text)**: Send message to Twitch chat
+- **getBalance(userID)**: Get specified user balance
+- **getInput(...index?)**: Get user input from message (e.g. `!command bear fox dog`, getInput(1) -> returns "bear") or returns a full array if index is not specified.
+- **addBalance(userID, amount)**: Add specified amount of money to user
+- **setBalance(userID, amount)**: Set specified amount of money to user
+- **subtractBalance(userID, amount)**: Subtract specified amount of money to user
+
+**Available variables**
+- **client**: Access to ChatClient, ApiClient, and Socket.IO Client, refer to [ClientServices](https://github.com/wrong-lang/manao/blob/main/types/index.d.ts#L41)
+- **meta**: Collections of useful data, such as user data, refer to [CommandMeta](https://github.com/wrong-lang/manao/blob/main/types/index.d.ts#L47)
+- **message**: The full message received from the chat (E.g. `!command abc`)
+- **args**: An array of user inputs
+- **language**: Current language
+
+---
+
+### Simple reply
+
+**!hello [name]**: Greets user that execute this command or a specified text
+```
+let name = getInput(1) || `@{meta.user}`
+say(`Hello ${name}!`)
+```
