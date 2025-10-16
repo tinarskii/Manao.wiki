@@ -6,6 +6,8 @@ If you enjoy using ManaoBot, you can support its development by donating this pr
 ### Thai Donations
 - PromptPay: 098-417-6673
 - Bank Account No. 100-9-03813-7 (Krungsri Bank)
+- GitHub Sponsors: https://github.com/sponsors/tinarskii
 
 ### International Donations
 - Ko-fi: [@tinarskii](https://ko-fi.com/tinarskii)
+- GitHub Sponsors: https://github.com/sponsors/tinarskii
