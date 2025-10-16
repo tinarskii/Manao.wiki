@@ -13,14 +13,6 @@ Welcome to the ManaoBot wiki! This wiki has all resources for using ManaoBot. Yo
 
 ---
 
-### Overlay
-1. [Chat Overlay]
-2. [Feed Overlay]
-3. [Music Overlay]
-4. [Soundboard Player Overlay]
-
----
-
 ### Commands
 - [Moderation Commands](https://github.com/wrong-lang/manao/wiki/Moderation-Commands)
 - [Social Commands](https://github.com/wrong-lang/manao/wiki/Social-Commands)
