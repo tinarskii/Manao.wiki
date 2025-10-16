@@ -1,17 +1,18 @@
-# 🌸 ManaoBot Wiki
+# 🍋 Manao Wiki 🥤
 
-Welcome to the **ManaoBot Wiki**!  
+Welcome to the **Manao Wiki**!  
 This sidebar will help you quickly find guides, overlay setups, and command references.
 
 ---
 
 ## 📘 Guides
-- [Retrieving Client ID and Secret from Twitch](https://github.com/wrong-lang/manao/wiki/Retrieving-Client-ID-and-Secret-from-Twitch)
-- [Project Installation](https://github.com/wrong-lang/manao/wiki/Project-Installation)
-- [Setting up Manao](https://github.com/wrong-lang/manao/wiki/Setting-up-Manao)
-- [Using ManaoWeb](https://github.com/wrong-lang/manao/wiki/Using-ManaoWeb)
-- [Adding Overlays in OBS](https://github.com/wrong-lang/manao/wiki/adding-overlays-in-obs)
-- [Writing Your First Custom Command](https://github.com/wrong-lang/manao/wiki/writing-your-first-custom-command)
+1. [Retrieving Client ID and Secret from Twitch](https://github.com/wrong-lang/manao/wiki/Retrieving-Client-ID-and-Secret-from-Twitch)
+2. [Project Installation](https://github.com/wrong-lang/manao/wiki/Project-Installation)
+3. [Setting up Manao](https://github.com/wrong-lang/manao/wiki/Setting-up-Manao)
+4. [Using ManaoWeb](https://github.com/wrong-lang/manao/wiki/Using-ManaoWeb)
+5. [Adding Overlays in OBS](https://github.com/wrong-lang/manao/wiki/adding-overlays-in-obs)
+6. [Linking Channel Points to Soundboard](https://github.com/wrong-lang/manao/wiki/linking-channel-points-to-soundboard)
+7. [Writing Your First Custom Command](https://github.com/wrong-lang/manao/wiki/writing-your-first-custom-command)
 
 ---
 
