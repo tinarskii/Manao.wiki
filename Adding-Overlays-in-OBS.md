@@ -42,7 +42,7 @@ A properties window will appear. Here’s what to do:
 - **Refresh browser when scene becomes active:**  
   Keep **checked**, so it automatically reloads when OBS restarts.
 
-> Don't need to click "Control audio via OBS" for music or soundboard player overlay, you can control by interacting the page, see [this section](#-5.-Using-the-Interact-Button)
+> Don't need to click "Control audio via OBS" for music or soundboard player overlay, you can control by interacting the page, see [this section](#5-using-the-interact-button)
 
 Then click **OK**.
 
