@@ -3,10 +3,14 @@
 
 If you enjoy using ManaoBot, you can support its development by donating this project.
 
-### Thai Donations
-- PromptPay: 098-417-6673
-- Bank Account No. 100-9-03813-7 (Krungsri Bank)
-- GitHub Sponsors: https://github.com/sponsors/tinarskii
+**มะนาวบอต** เป็นโปรแกรมโอเพ่นซอร์สและฟรีเขียนโดย [@ทินนาร์สกี้](https://twitch.tv/tinarskii) เอาไว้ให้สตรีมเมอร์รวม tools ไว้ที่เดียวง่าย ๆ ไม่ต้องไปล็อกอินมั่วซั่ว
+
+ถ้าชอบก็กดไลก์ ใช่กดแชร์ ดีกว่าก็คือกดโอน
+
+### ให้คนไทยจ่าย
+- พร้อมเพย์: 098-417-6673
+- เลขบัญชี 100-9-03813-7 (ธ.กรุงศรี)
+- กิตฮับ: https://github.com/sponsors/tinarskii
 
 ### International Donations
 - Ko-fi: [@tinarskii](https://ko-fi.com/tinarskii)
