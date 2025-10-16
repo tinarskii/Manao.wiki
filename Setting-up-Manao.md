@@ -5,9 +5,9 @@ Setting up Manao is a simple process. This continues from the previous guide whe
 
 ### 1. Setting up Client ID and Secret
 
-At first, you will be prompt for language (English/Thai). Use your arrow keys to select and press `Enter` to confirm. 
+At first, you will be prompt for language (English/Thai). Use your arrow keys to select and press `Enter` to confirm.
 
-Then, a step-by-step guide will be shown on how to retrieve client id and secrets. If you have read [this guide](https://github.com/wrong-lang/manao/wiki/Retrieving-Client-ID-and-Secret-from-Twitch) you may skip this by typing `n` and press `Enter`. 
+Then, a step-by-step guide will be shown on how to retrieve client id and secrets. If you have read [this guide](https://github.com/wrong-lang/manao/wiki/Retrieving-Client-ID-and-Secret-from-Twitch) you may skip this by typing `n` and press `Enter`.
 
 Another confirmation prompt will be shown, press `Enter` again to skip.
 
@@ -24,7 +24,7 @@ indicates that Client ID and Secret you entered are correct.
 If you have an account for the bot (can be any account), please switch to that account in the browser before pressing `Enter`. If you don't have one, you can use your broadcaster account to continue without having to logout.
 
 Then, this message:
-`To continue, please login to your BROADCASTER Twitch account (the primary account for streaming)` will be shown if you finished authorizing bot account. 
+`To continue, please login to your BROADCASTER Twitch account (the primary account for streaming)` will be shown if you finished authorizing bot account.
 
 Switch to your broadcaster account (or do nothing if you don't have bot account), then press `Enter` to authorize the application again.
 
