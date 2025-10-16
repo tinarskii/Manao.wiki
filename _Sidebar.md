@@ -15,14 +15,6 @@ This sidebar will help you quickly find guides, overlay setups, and command refe
 
 ---
 
-## 🎨 Overlays
-- [Chat Overlay](https://github.com/wrong-lang/manao/wiki/Chat-Overlay)
-- [Feed Overlay](https://github.com/wrong-lang/manao/wiki/Feed-Overlay)
-- [Music Overlay](https://github.com/wrong-lang/manao/wiki/Music-Overlay)
-- [Soundboard Player Overlay](https://github.com/wrong-lang/manao/wiki/Soundboard-Player-Overlay)
-
----
-
 ## ⚔️ Commands
 - [Moderation Commands](https://github.com/wrong-lang/manao/wiki/Moderation-Commands)
 - [Social Commands](https://github.com/wrong-lang/manao/wiki/Social-Commands)
