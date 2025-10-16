@@ -11,6 +11,7 @@ If you enjoy using ManaoBot, you can support its development by donating this pr
 - พร้อมเพย์: 098-417-6673
 - เลขบัญชี 100-9-03813-7 (ธ.กรุงศรี)
 - กิตฮับ: https://github.com/sponsors/tinarskii
+- หรือจะโดเนทผ่าน tipme ตอนสตรีมก็ได้นะ: https://tipme.in.th/tinarskii
 
 ### International Donations
 - Ko-fi: [@tinarskii](https://ko-fi.com/tinarskii)
