@@ -15,7 +15,8 @@ This sidebar will help you quickly find guides, overlay setups, and command refe
 4. [Using ManaoWeb](https://github.com/wrong-lang/manao/wiki/Using-ManaoWeb)
 5. [Adding Overlays in OBS](https://github.com/wrong-lang/manao/wiki/adding-overlays-in-obs)
 6. [Linking Channel Points to Soundboard](https://github.com/wrong-lang/manao/wiki/linking-channel-points-to-soundboard)
-7. [Writing Your First Custom Command](https://github.com/wrong-lang/manao/wiki/writing-your-first-custom-command)
+7. [Adding Custom Replies](https://github.com/wrong-lang/manao/wiki/Adding-Custom-Replies)
+8. [Writing Your First Custom Command](https://github.com/wrong-lang/manao/wiki/writing-your-first-custom-command)
 
 ## 📘 คู่มือภาษาไทย
 1. [รับไคล์แอนต์ไอดีและซีเครทจากทวิช](https://github.com/wrong-lang/manao/wiki/%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B9%84%E0%B8%84%E0%B8%A5%E0%B9%8C%E0%B9%81%E0%B8%AD%E0%B8%99%E0%B8%95%E0%B9%8C%E0%B9%84%E0%B8%AD%E0%B8%94%E0%B8%B5%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%8B%E0%B8%B5%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%97%E0%B8%88%E0%B8%B2%E0%B8%81%E0%B8%97%E0%B8%A7%E0%B8%B4%E0%B8%8A)
