@@ -41,4 +41,7 @@ Then, bun and TwitchCLI installation script will be run. If successful, it will 
 
 ![](https://github.com/user-attachments/assets/e72e3114-9137-49cd-af00-2e82a80bd453)
 
+<img width="950" height="900" alt="image" src="" />
+
+
 Leave blank then press `Enter` to continue to setup process.
