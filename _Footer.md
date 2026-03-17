@@ -8,8 +8,8 @@ If you enjoy using ManaoBot, you can support its development by donating this pr
 ถ้าชอบก็กดไลก์ ใช่กดแชร์ ดีกว่าก็คือกดโอน
 
 ### ให้คนไทยจ่าย
-- พร้อมเพย์: 098-417-6673
-- เลขบัญชี 100-9-03813-7 (ธ.กรุงศรี)
+- พร้อมเพย์: ๐๙๘-๔๑๗-๖๖๗๓
+- เลขบัญชี ๑๐๐-๙-๐๓๘๑๓-๗ (ธ.กรุงศรี)
 - กิตฮับ: https://github.com/sponsors/tinarskii
 - หรือจะโดเนทผ่าน tipme ตอนสตรีมก็ได้นะ: https://tipme.in.th/tinarskii
 
